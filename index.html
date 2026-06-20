@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Personal homepage of Zongzhuo Liu, focused on reinforcement learning, UAV flight control, and autonomous navigation."
+    />
+    <title>Zongzhuo Liu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Site header">
+      <a class="brand" href="#top" aria-label="Zongzhuo Liu homepage">
+        <span class="brand-mark">ZL</span>
+        <span>Zongzhuo Liu</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-copy">
+          <p class="eyebrow">UAV Autonomy / Reinforcement Learning / Flight Control</p>
+          <h1>Zongzhuo Liu</h1>
+          <p class="hero-subtitle">
+            M.Eng. candidate at Southern University of Science and Technology,
+            working on reinforcement learning for UAV flight control and
+            autonomous navigation.
+          </p>
+          <div class="hero-actions" aria-label="Profile links">
+            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button secondary" href="cv.html">CV</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="UAV navigation system visual">
+          <img
+            src="assets/uav-system.svg"
+            alt="Diagram of a UAV autonomy stack linking LiDAR inertial odometry, planning, and control"
+          />
+        </div>
+      </section>
+
+      <section class="profile-strip" aria-label="Profile summary">
+        <div>
+          <span class="label">Education</span>
+          <strong>Master, Southern University of Science and Technology</strong>
+          <strong>B.Eng., Tiangong University</strong>
+        </div>
+        <div>
+          <span class="label">Research</span>
+          <strong>Reinforcement Learning, UAV Flight Control</strong>
+        </div>
+        <div>
+          <span class="label">Contact</span>
+          <strong>Email · GitHub · CV</strong>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Work</p>
+          <h2>Projects</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-media media-rl">
+              <span>RL Control</span>
+            </div>
+            <div class="project-body">
+              <h3>PerchRL</h3>
+              <p>
+                Reinforcement learning based UAV perching and landing control,
+                focused on sim-to-real robustness and agile flight behavior.
+              </p>
+              <div class="tag-row">
+                <span>Reinforcement Learning</span>
+                <span>UAV Control</span>
+                <span>Sim-to-Real</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media media-search">
+              <span>Autonomous Search</span>
+            </div>
+            <div class="project-body">
+              <h3>AirHunt</h3>
+              <p>
+                UAV autonomous search system for exploration and target finding,
+                combining decision-making, planning, and flight constraints.
+              </p>
+              <div class="tag-row">
+                <span>Autonomous Exploration</span>
+                <span>Motion Planning</span>
+                <span>Robotics</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media media-gps">
+              <span>GPS-Denied Flight</span>
+            </div>
+            <div class="project-body">
+              <h3>GPS-Denied UAV Navigation</h3>
+              <p>
+                Integrated LiDAR-inertial odometry, local planning, and flight
+                control through ROS2/DDS, with deployment on a real UAV platform.
+              </p>
+              <div class="tag-row">
+                <span>ROS2/DDS</span>
+                <span>LIO</span>
+                <span>PX4 Control</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split-section" id="experience">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2>Research and Engineering</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date">2026.04 - Present</div>
+            <div>
+              <h3>Flight Control Algorithm Intern</h3>
+              <p class="muted">Haike Technology</p>
+              <p>
+                Completed navigation-planning-control chain integration based on
+                ROS2/DDS, and supported real-world autonomous flight in
+                GPS-denied scenarios.
+              </p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">Master</div>
+            <div>
+              <h3>Southern University of Science and Technology</h3>
+              <p>
+                Research on reinforcement learning for UAV control, autonomous
+                navigation, and sim-to-real robotic systems.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Open to research and engineering opportunities in UAV autonomy.</h2>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:12432388@mail.sustech.edu.cn">Email</a>
+          <a href="https://github.com/dataking-AI">GitHub</a>
+          <a href="cv.html">CV</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="year"></span> Zongzhuo Liu</span>
+      <span>Built for GitHub Pages</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
